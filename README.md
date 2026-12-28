@@ -5,7 +5,7 @@
 <!-- showcase:banner:end -->
 
 <!-- showcase:nav:start -->
-**CompleteTech ManageEngine Tools** · [All repositories](https://github.com/CompleteTech-ManageEngine) · [Docs](docs/) · [Contributing](CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-ManageEngine/.github/blob/main/SECURITY.md)
+**CompleteTech LLC Skills** · [Start here](ONBOARDING.md) · [Agent instructions](SKILL.md) · [Skill library](https://github.com/CompleteTech-Skills/agentic-services-orchestrator-skill/blob/main/references/skill-family.md) · [Contributing](CONTRIBUTING.md)
 <!-- showcase:nav:end -->
 
 <div align="center">
@@ -19,8 +19,8 @@
 <!-- showcase:badges:end -->
 
 <!-- showcase:tagline:start -->
-<!-- showcase:tagline:generated sha256=1f2fdfa0a70390e8fbb4d31d778d872ef692fbb69cfef94b35366f2d4e4f22a9 -->
-**Read-only ServiceDesk Plus on-premises assessment for cloud migration readiness**
+<!-- showcase:tagline:generated sha256=9778e2a68ac1dbcc71a6c2efd0cd7eeb59bde8c8dd3f0f058a1d6be151e7e352 -->
+**Check on-premises ServiceDesk Plus for cloud migration readiness, read-only, with CompleteTech LLC branded reports.**
 <!-- showcase:tagline:end -->
 
 </div>
@@ -103,7 +103,7 @@ flowchart LR
 | Runtime | `python3` (3.10 or newer), standard library only |
 | Optional | `openpyxl` for the branded workbook; `python-docx` for Word copies; Microsoft Edge or Google Chrome for branded PDFs |
 | Network | Only the ServiceDesk Plus host the operator names; GET requests through one global rate limiter |
-| Homepage | https://github.com/CompleteTech-ManageEngine/sdp-cloud-readiness |
+| Homepage | https://github.com/CompleteTech-Skills/sdp-cloud-readiness |
 | License | Code, templates and documentation: MIT. Brand assets are reserved; see `BRAND_ASSETS.md` |
 | Install | Place the whole folder in the agent's skills directory as `sdp-cloud-readiness` (for Claude Code, `~/.claude/skills/sdp-cloud-readiness`) |
 
