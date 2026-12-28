@@ -1,37 +1,95 @@
 {
- "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
- "fingerprint": "1f004a30ee24c4fab2595c074cb3cfbb91d165c6dd0e36a0f6a8fb08d4807b53",
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Check on-premises ServiceDesk Plus for cloud migration readiness, read-only, with CompleteTech LLC branded reports.",
+   "icon_sha256": "a190ebe82d00940b460331ff8c664c403d1d6b70bafb344a503ad305d57ba5c0",
+   "language": "Python",
+   "license": "MIT",
+   "override_sha256": "0bc76c304a62eea6be5cd65eb376eb9320dac38df5b9541b61f00f5964e325e2",
+   "owner": "CompleteTech-Skills",
+   "repo": "sdp-cloud-readiness",
+   "topics": [
+    "agent-skills",
+    "agentic-ai",
+    "claude-skill",
+    "codex-skill",
+    "completetech",
+    "python"
+   ],
+   "type": "agent-skills",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "e766d808b3af7aa68de97a9a757de96cf0ae0b22daf34f9526a0e58821b14e4f"
+   },
+   "docs/images/banner.png": {
+    "sha256": "aa4ec5a62a9dd45b2faf322eac43efd1097ea07e5d8414b2254116b91ff00946"
+   },
+   "docs/images/card.svg": {
+    "sha256": "5c935425f8d17955d2e993c786d4b8c2aba9bd764d0407dd3cca8cba6dfee99c"
+   },
+   "docs/images/example-branded-report.png": {
+    "sha256": "83af5016b34eb704254c496fa791001c865bd34a6ab4c7ea5d1258c381df076d"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "247f7b8f381ca44616533d9b68a4b49ef8c4056a973600cf5d055d03a05eb339",
  "inputs": {
-  "description": "Read-only ServiceDesk Plus on-premises assessment for cloud migration readiness",
-  "icon_sha256": null,
+  "description": "Check on-premises ServiceDesk Plus for cloud migration readiness, read-only, with CompleteTech LLC branded reports.",
+  "icon_sha256": "a190ebe82d00940b460331ff8c664c403d1d6b70bafb344a503ad305d57ba5c0",
   "language": "Python",
   "license": "MIT",
-  "override_sha256": null,
-  "owner": "CompleteTech-ManageEngine",
+  "override_sha256": "0bc76c304a62eea6be5cd65eb376eb9320dac38df5b9541b61f00f5964e325e2",
+  "owner": "CompleteTech-Skills",
   "repo": "sdp-cloud-readiness",
-  "topics": [],
+  "topics": [
+   "agent-skills",
+   "agentic-ai",
+   "claude-skill",
+   "codex-skill",
+   "completetech",
+   "python"
+  ],
   "type": "agent-skills",
   "visibility": "public"
  },
  "outputs": {
   "banner.png": {
-   "bytes": 89638,
+   "bytes": 136845,
    "chips": [
     {
      "box": [
       520,
-      243.0,
-      126.7,
+      241.6,
+      193.8,
       38
      ],
      "kind": "key",
-     "source": "type",
-     "text": "Agent skill"
+     "source": "override",
+     "text": "GET requests only"
     },
     {
      "box": [
-      658.7,
-      243.0,
+      725.8,
+      241.6,
+      170.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "topics",
+     "text": "Claude · Codex"
+    },
+    {
+     "box": [
+      907.8,
+      241.6,
       96.1,
       38
      ],
@@ -41,8 +99,8 @@
     },
     {
      "box": [
-      766.8,
-      243.0,
+      1015.9,
+      241.6,
       63.6,
       38
      ],
@@ -51,21 +109,43 @@
      "text": "MIT"
     }
    ],
-   "fingerprint": "1f004a30ee24c4fab2595c074cb3cfbb91d165c6dd0e36a0f6a8fb08d4807b53",
-   "icon_source": "org-mark",
+   "fingerprint": "247f7b8f381ca44616533d9b68a4b49ef8c4056a973600cf5d055d03a05eb339",
+   "icon_source": "repo",
    "px": [
-    1280,
-    360
+    2560,
+    720
    ],
    "repository_id": 1428476873,
-   "scale": 1,
-   "sha256": "b6880f423efd4d37542e0ac43b8d7d8e29c4ec5e0cf6ad7d4210eaa1263140aa"
+   "scale": 2,
+   "sha256": "aa4ec5a62a9dd45b2faf322eac43efd1097ea07e5d8414b2254116b91ff00946"
   },
   "card.svg": {
-   "bytes": 19731,
-   "fingerprint": "1f004a30ee24c4fab2595c074cb3cfbb91d165c6dd0e36a0f6a8fb08d4807b53",
+   "bytes": 28084,
+   "fingerprint": "247f7b8f381ca44616533d9b68a4b49ef8c4056a973600cf5d055d03a05eb339",
    "repository_id": 1428476873,
-   "sha256": "2170af48dc34bfe246f82bdf7b7b4b4a25d79d3f08506ec546086853f4e2821e"
+   "sha256": "5c935425f8d17955d2e993c786d4b8c2aba9bd764d0407dd3cca8cba6dfee99c"
+  }
+ },
+ "provenance": {
+  "fingerprint": "247f7b8f381ca44616533d9b68a4b49ef8c4056a973600cf5d055d03a05eb339",
+  "first_run_at": "2026-12-28T22:56:54Z",
+  "last_changed_at": "2026-12-28T22:56:54Z",
+  "last_run_at": "2026-12-28T22:56:54Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg",
+   "docs/images/example-branded-report.png"
+  ],
+  "target": {
+   "id": "CompleteTech-Skills/sdp-cloud-readiness",
+   "kind": "repo"
   }
  },
  "schema": 1,
